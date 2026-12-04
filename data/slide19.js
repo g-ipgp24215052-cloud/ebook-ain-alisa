@@ -1,0 +1,2 @@
+// published-content-manifest:{}
+(function(){var loadHandler=window['sl_{00EAEA7B-2775-42C1-BC33-9DB8DCD9CCD8}'];loadHandler&&loadHandler(18, '<div id="spr0_b509803"><div id="spr1_b509803" class="kern slide"><img id="img1_b509803" src="data/img1.png" width="1280px" height="720px" alt="" style="left:0px;top:0px;"/></div><div id="spr2_b509803" class="kern slide"><div id="spr3_b509803" style="left:-0.027px;top:0.07px;"><img id="img0_b509803" src="data/img23.jpg" width="1280.25" height="714.75" alt="" style="left:-0.094px;top:0.071px;"/></div></div></div>', '{"s":[]}');})();
